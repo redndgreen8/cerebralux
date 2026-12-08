@@ -1,0 +1,61 @@
+CerebraLux Open-Source Licensing
+================================
+
+This repository contains software, firmware, hardware design files, and
+documentation for the CerebraLux wireless optogenetic stimulation probe.
+
+1. Software and Firmware (MIT License)
+--------------------------------------
+Applies to all source code under `software/`, `firmware/`, and scripts under
+`hardware/cad/`, `hardware/pcb/`, or `archive/`.
+
+MIT License
+
+Copyright (c) 2017-2026 CerebraLux Contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+2. Hardware Designs & Documentation (CC BY 4.0)
+-----------------------------------------------
+Applies to PCB design files (`hardware/pcb/`), CAD models and drawings
+(`hardware/cad/`), manuals, and documentation (`docs/`), except where otherwise
+noted.
+
+Licensed under the Creative Commons Attribution 4.0 International License
+(CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+
+3. Published Paper Attribution (CC BY 3.0)
+------------------------------------------
+Original v1.0 design specifications and manual figures are derived from the
+open-access publication:
+
+  Dagnew et al., "CerebraLux: a low-cost, open-source, wireless probe for
+  optogenetic stimulation," Neurophotonics 4(4), 045001 (2017).
+  DOI: https://doi.org/10.1117/1.NPh.4.4.045001
+
+Published by SPIE under a Creative Commons Attribution 3.0 Unported License
+(CC BY 3.0). Distribution or reproduction of that work in whole or in part
+requires attribution of the original publication, including its DOI.
+
+4. Third-Party Attributions
+---------------------------
+- IR transmit/receive protocol builds on Ken Shirriff's Arduino-IRremote
+  library (https://github.com/Arduino-IRremote/Arduino-IRremote).
+- Max IR LED driver reference schematic (`fig10_max_ir_led_schematic.png`) is
+  derived from SparkFun `PowerIR-v11` (CC BY-SA 3.0).

@@ -1,0 +1,5 @@
+qty,digikey_part_number,description,unit_price_usd,total_usd,notes
+10,631-1036-1-ND,16MHz +/-50ppm Crystal 20pF 200 Ohm -10C ~ 60C 4-SMD No Lead (FA-20H),3.16,31.6,Matches v1.0 PCB Q1
+10,TSOP75438WCT-ND,IC IR RCVR MOD SIDE VIEW (38 kHz),1.683,16.83,Early side-view variant; published v1.0 uses top-view TSOP75438TTCT-ND
+10,490-5930-1-ND,CAP CER 20PF 50V NP0 0402,0.1,1.0,Matches v1.0 PCB C1/C2
+10,311-47.0KLRCT-ND,RES SMD 47K OHM 1% 1/16W 0402,0.1,1.0,Early prototype value; published v1.0 uses 20 Ohm AC0402JR-0720RL-ND

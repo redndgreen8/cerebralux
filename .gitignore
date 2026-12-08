@@ -1,0 +1,36 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+
+# Arduino / PlatformIO
+.pio/
+*.hex
+*.elf
+*.bin
+
+# EAGLE / KiCad backups & temporaries
+*.b#?
+*.s#?
+*.l#?
+*-backups/
+*.kicad_pcb-bak
+*.kicad_sch-bak
+fp-info-cache
+
+# CAD temporaries
+*.fcstd1
+*.bak
