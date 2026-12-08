@@ -1,0 +1,26 @@
+(kicad_sch
+  (version 20231120)
+  (generator "cerebralux_v1_recovery")
+  (generator_version "1.0")
+  (uuid "b5e76ddb-79fd-5f5d-b53c-0b5f108f0153")
+  (paper "A4")
+  (title_block
+    (title "CerebraLux v1.0 Max IR LED Transmitter Booster (PowerIR-v11)")
+    (date "2017-04-06")
+    (rev "v1.1")
+    (company "Derived from SparkFun PowerIR-v11 (CC BY-SA 3.0) / CerebraLux Manual Fig. 10")
+    (comment 1 "Connect JP1.2 (CONTROL) to Arduino Uno Pin 3, JP1.3 to 5V, JP1.1 to GND")
+  )
+  (lib_symbols)
+
+  (text "MAX IR LED BOOSTER CIRCUIT (PowerIR-v11 — Manual Fig. 10)\n\nComponents:\n  JP1  : 3-pin 0.1 inch header (Pin 1 = GND, Pin 2 = CONTROL [Uno D3], Pin 3 = VCC [5V])\n  R1   : 330 Ohm 1/4W resistor (base current limiter; Stackpole CFM12JT330R)\n  R2   : 56 Ohm 1/4W resistor (IR LED current limiter, ~50 mA @ 5V; Stackpole CFM12JT56R0)\n  Q1   : 2N3904 NPN BJT transistor (TO-92, low-side switch)\n  LED1 : 950 nm Infrared LED (SparkFun COM-09349, 5 mm T-1 3/4)\n\nConnections:\n  JP1.3 (5V VCC) -> R2.1 | R2.2 -> LED1.Anode | LED1.Cathode -> Q1.Collector\n  JP1.2 (Uno D3) -> R1.1 | R1.2 -> Q1.Base\n  Q1.Emitter     -> JP1.1 (GND)\n\nDesign Math (from Fig. 10):\n  I_LED = (5.0V - Vf_IR[1.5V] - Vce_sat[0.7V]) / 56 Ohm = 50 mA\n  P_R2  = (0.05A)^2 * 56 Ohm = 0.14 W (1/4W or 1/2W resistor rated safely)"
+    (exclude_from_sim no)
+    (at 25.4 25.4 0)
+    (effects (font (size 2.0 2.0)) (justify left top))
+    (uuid "d082234d-2807-542b-bce0-a2314dd1b04a")
+  )
+
+  (sheet_instances
+    (path "/" (page "1"))
+  )
+)

@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cerebralux-v1-gui"
+version = "1.0.1"
+description = "Recovered Python 3 host control GUI for CerebraLux v1.0 (Neurophotonics 2017)"
+readme = "../README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+dependencies = [
+    "pyserial>=3.5",
+]
+
+[project.scripts]
+cerebralux-v1-gui = "gui:main"

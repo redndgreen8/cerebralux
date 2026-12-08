@@ -2,6 +2,12 @@
 
 ## Current Contents
 
+### Recovered & Build-Verified (`v1_recovered/`) — Recommended for v1.0 Hardware
+* [`v1_recovered/platformio.ini`](v1_recovered/platformio.ini) — PlatformIO project targeting `uno` (`IR_LEDsend`) and `atmega328p` @ 16 MHz (`IR_test`) with `Arduino-IRremote` v4.x.
+* [`v1_recovered/IR_LEDsend/IR_LEDsend.ino`](v1_recovered/IR_LEDsend/IR_LEDsend.ino) — Modernized `IRremote` v4.x transmitter preserving 100% v1.0 Sony 16-bit wire compatibility.
+* [`v1_recovered/IR_test/IR_test.ino`](v1_recovered/IR_test/IR_test.ino) — Modernized `IRremote` v4.x headstage receiver fixing the legacy intensity integer-division truncation and `zeroSignal` index bug.
+* [`v1_recovered/tests/test_protocol.cpp`](v1_recovered/tests/test_protocol.cpp) — Native host C++ loopback test suite (`clang++ -std=c++17 -Ifirmware/v1_recovered/tests/mocks firmware/v1_recovered/tests/test_protocol.cpp -o /tmp/test_fw && /tmp/test_fw`).
+
 ### Verbatim Archive (`v1_legacy/`)
 * [`v1_legacy/IR_LEDsend/IR_LEDsend.ino`](v1_legacy/IR_LEDsend/IR_LEDsend.ino) — Arduino Uno IR transmitter sketch, extracted verbatim from the canonical v1.0 manual (Table 3 of *Neurophotonics* 2017).
 * [`v1_legacy/IR_test/IR_test.ino`](v1_legacy/IR_test/IR_test.ino) — Head-mounted ATmega328P-AU IR receiver & LED controller sketch, extracted verbatim from the canonical v1.0 manual (Table 4 of *Neurophotonics* 2017).

@@ -2,6 +2,12 @@
 
 ## Current Contents
 
+### Recovered Python 3 GUI (`v1_recovered/`) — Recommended for v1.0 Hardware
+* [`v1_recovered/gui.py`](v1_recovered/gui.py) — Drop-in Python 3 Tkinter GUI faithfully recovering Figure 3 of *Neurophotonics* (2017): ON/OFF/Intensity slider, live dynamic PWM waveform canvas, Arduino auto-detection, complete 3-integer `Activate`/`STOP` framing, and `--mock` offline mode.
+* [`v1_recovered/protocol.py`](v1_recovered/protocol.py) — Pure-Python v1.0 wire encoder, validator, pulse metrics, and `MockSerialPort`.
+* [`v1_recovered/assets/`](v1_recovered/assets/pwm-waveform.svg) — Regenerated `pwm-waveform.svg` and `pwm-waveform.png`.
+* [`v1_recovered/tests/test_v1_gui.py`](v1_recovered/tests/test_v1_gui.py) — Unit tests (`python3 -m unittest discover -s software/v1_recovered/tests -v`).
+
 ### Legacy Archive (`v1_legacy/`)
 
 * [`v1_legacy/optogenetics_gui_py2.py`](v1_legacy/optogenetics_gui_py2.py) — Early Python 2.7 Tkinter GUI (`ON time`, `OFF time`, `Period`, `Frequency`, `Activate LED`, `STOP`).

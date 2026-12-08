@@ -1,6 +1,6 @@
 # CerebraLux Mechanical & CAD Hardware
 
-The original Fusion 360 (`.f3d`) CAD/CAM files for the baseplate (`HB_B10`), spoilholder, and stereotaxic adapter were not included in the recovered source archive.
+The original Fusion 360 (`.f3d`) CAD/CAM files for the baseplate (`HB_B10`), spoilholder, and stereotaxic adapter were not included in the recovered source archive. **Parametric reconstructions and ready-to-print watertight STLs are available in [`v1_parametric/`](v1_parametric/README.md).**
 
 ## Surviving Reference Assets (`reference/`)
 

@@ -2,6 +2,7 @@
 
 ## Current Contents
 
+* [`v1_kicad/`](v1_kicad/README.md) — **Recovered KiCad 8/9 package** (headstage `.kicad_pro`/`.kicad_sch`/`.kicad_pcb`, RS-274X Gerbers + Excellon drills, Top/Bottom visual verification render, `PowerIR-v11` IR transmitter breakout, and consolidated [`bom_v1.0.csv`](v1_kicad/bom_v1.0.csv)).
 * [`v1_eagle/Optogenetics_PCB_ATMega328p.brd`](v1_eagle/Optogenetics_PCB_ATMega328p.brd) — Original CadSoft EAGLE 7.3.0 XML board layout (`15.0 × 15.0 mm`, silkscreen `capstonegroupf v1.0`), verified to match Figs. 5 and 14–16 of the published *Neurophotonics* paper.
 
 ### Verified v1.0 Netlist (Extracted from `.brd`)

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="220" viewBox="0 0 420 220">
+  <rect width="420" height="220" fill="#ffffff"/>
+  <!-- Baseline -->
+  <line x1="20" y1="168" x2="400" y2="168" stroke="#999999" stroke-width="1.2"/>
+  <!-- PWM Square Wave (10% duty, 2 cycles) -->
+  <polyline points="20,168 48,168 48,58 104,58 104,168 228,168 228,58 284,58 284,168 400,168"
+            fill="none" stroke="#1f77b4" stroke-width="2.6" stroke-linejoin="miter"/>
+  <!-- Period markers -->
+  <line x1="48" y1="30" x2="48" y2="54" stroke="#666666" stroke-dasharray="3,3"/>
+  <line x1="228" y1="30" x2="228" y2="54" stroke="#666666" stroke-dasharray="3,3"/>
+  <line x1="48" y1="38" x2="228" y2="38" stroke="#333333" stroke-width="1.2"/>
+  <polygon points="48,38 56,34 56,42" fill="#333333"/>
+  <polygon points="228,38 220,34 220,42" fill="#333333"/>
+  <text x="138" y="24" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#222222">Period = On time + Off time</text>
+  <!-- On time marker -->
+  <line x1="48" y1="184" x2="104" y2="184" stroke="#333333" stroke-width="1.2"/>
+  <polygon points="48,184 55,180 55,188" fill="#333333"/>
+  <polygon points="104,184 97,180 97,188" fill="#333333"/>
+  <text x="76" y="203" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222222">On time</text>
+  <!-- Off time marker -->
+  <line x1="104" y1="184" x2="228" y2="184" stroke="#333333" stroke-width="1.2"/>
+  <polygon points="104,184 111,180 111,188" fill="#333333"/>
+  <polygon points="228,184 221,180 221,188" fill="#333333"/>
+  <text x="166" y="203" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#222222">Off time</text>
+</svg>

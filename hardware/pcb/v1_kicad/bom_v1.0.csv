@@ -1,0 +1,22 @@
+subsystem,designator,qty,component,manufacturer,mpn,distributor,distributor_pn,package,unit_price_usd_est,notes_2026
+Headstage PCB,PCB1,1,CerebraLux v1.0 15x15mm 2-layer PCB,OSH Park / JLCPCB,cerebralux_v1_headstage,OSH Park / JLCPCB,Custom Gerber,15x15 mm 2L,2.00,Use hardware/pcb/v1_kicad/headstage/gerbers/cerebralux_v1.0_gerbers.zip
+Headstage PCB,U2,1,ATmega328P-AU 8-bit AVR MCU,Microchip,ATMEGA328P-AU,Digi-Key,ATMEGA328P-AU-ND,TQFP-32 (0.8mm pitch),3.20,Active; must be pre-flashed before reflow on v1.0 PCB
+Headstage PCB,U1 (EAGLE U$2),1,38 kHz IR Receiver Top-View,Vishay,TSOP75438TT,Digi-Key,TSOP75438TTCT-ND,Heimdall SMD 4-pin,1.50,Active; note early PO had side-view WCT variant—use TT top-view
+Headstage PCB,LED1,1,Full-Color SMD RGB LED (Blue 470nm),Kingbright,AAAF5051-04,Kingbright / Digi-Key,AAAF5051-04,5050 6-pin SMD,1.20,Verify stock; drop-in 5050 RGB common-cathode or dedicated 470nm 5050 LED if obsolete
+Headstage PCB,Q1,1,16 MHz +/-50ppm 20pF SMD Crystal,Epson,FA-20H 16.0000MF20X-K3,Digi-Key,631-1036-1-ND,2.5x2.0mm 4-SMD (FA-20H),1.10,Active; matches v1.0 PCB Q1 footprint
+Headstage PCB,C1 C2,2,20 pF 50V C0G/NP0 Ceramic Capacitor,Murata,GRM1555C1H200JA01D,Digi-Key,490-5930-1-ND,0402,0.10,Active; crystal load caps
+Headstage PCB,R1 (R2 R3 opt),1,20 Ohm 1% 1/16W SMD Resistor,Yageo,AC0402JR-0720RL,Digi-Key,AC0402JR-0720RL-ND,0402,0.10,Populate R1 for Blue (D9); populate R2/R3 for multi-color RGB in Phase 2
+Headstage PCB,JP1,1,2-Pin Female Header (cut from 40-pin strip),SparkFun / Generic,PRT-00115,SparkFun,PRT-00115,2.54mm THT,0.20,Red (+) pin is closest to IR receiver
+Power,BAT1,1,3.7V 20 mAh Ultrathin LiPo Battery,Tenergy,PP031012 (30544-0),All-Battery / Amazon,30544-0,10x12x3 mm,8.50,Recommend protected cell w/ PCM if available
+Power,CHG1,1,Single-Cell Low-Current LiPo Charger (10-20mA),Leo Bodnar Electronics,LiPo-Charger,Leo Bodnar,products_id=215,Module,15.00,Any 10-20 mA constant-current 4.2V MCP73831 charger works
+Optics,FIB1,1,480/500 um Plastic Optical Fiber NA 0.63,Doric Lenses,BFP(480)_500/500-0.63,Doric Lenses,Custom length,500 um fiber,25.00,Cut to stereotaxic D/V depth
+Optics,FER1,1,1.25-1.27 mm Zirconia Ceramic Ferrule,Doric Lenses,ZF1.25,Doric Lenses,ZF1.25,1.25 mm OD,25.00,Mounts inside HB_B10 baseplate channel
+Mechanical,BP1,1,Baseplate HB_B10 (Black HDPE or Black SLA),Custom,HB_B10,In-house CNC / SLA / Protolabs,hardware/cad/v1_parametric/,12.22x9.01x4.58 mm,0.50,Black HDPE or black SLA resin strongly preferred over white to prevent light scatter
+Mechanical,MAG1-4,4,1/16 inch Neodymium Alignment Magnets,Magnet4us / K&J,D0201N40 (D101),Magnet4us / K&J,D0201N40,1/16 in dia,0.80,2 in baseplate + 2 stamped to PCB in opposing polarities
+Mechanical,SA1,1,Stereotaxic Adapter (Kopf 1766-AP fit),Custom 3D Print,CerebraLux_SA,In-house 3D printer,hardware/cad/v1_parametric/,3D Print,1.00,Fits Kopf Model 1766-AP cannula holder
+IR Transmitter,MCU_TX,1,Arduino Uno Rev3,Arduino,A000066,Arduino / Digi-Key,1050-1024-ND,Board,25.00,Drives PowerIR-v11 on PWM Pin 3
+IR Transmitter,LED_IR,1,950 nm Infrared LED (5 mm),SparkFun / Vishay,COM-09349 (TSAL6200),SparkFun / Digi-Key,COM-09349,T-1 3/4 5mm,0.95,940-950 nm emitter matching 38 kHz TSOP75438
+IR Transmitter,Q_TX,1,2N3904 NPN Transistor,Micro Commercial Co.,2N3904-AP,Digi-Key,2N3904-APCT-ND,TO-92,0.15,Active; PowerIR-v11 low-side driver
+IR Transmitter,R_TX1,1,330 Ohm 1/2W Carbon Film Resistor,Stackpole,CFM12JT330R,Digi-Key,S330HCT-ND,Axial THT,0.10,Active; Q1 base resistor
+IR Transmitter,R_TX2,1,56 Ohm 1/2W Carbon Film Resistor,Stackpole,CFM12JT56R0,Digi-Key,S56HCT-ND,Axial THT,0.10,Active; ~50 mA IR LED current limit
+Programming Tooling,ADP1,1,32-Pin TQFP-32 Programming Adapter,Xeltek / Adafruit,SA636 or 1163,Digi-Key,415-1028-ND or 1528-1065-ND,TQFP-32,5.00,Required only for v1.0 bare-chip pre-flashing (eliminated in Phase 3 v2.0)

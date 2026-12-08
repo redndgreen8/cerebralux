@@ -3,7 +3,7 @@
 **CerebraLux: A Low-Cost, Open-Source, Wireless Probe for Optogenetic Stimulation**
 
 > Converted to Markdown from the v1.0 Appendix manual of Dagnew et al., *Neurophotonics* 4(4), 045001 (2017), DOI: [`10.1117/1.NPh.4.4.045001`](https://doi.org/10.1117/1.NPh.4.4.045001) (CC BY 3.0).
-> Original firmware sketches have been extracted into [`firmware/v1_legacy/`](../../firmware/v1_legacy/).
+> Original firmware sketches have been extracted into [`firmware/v1_legacy/`](../../firmware/v1_legacy/) and modernized in [`firmware/v1_recovered/`](../../firmware/v1_recovered/).
 
 ---
 
@@ -49,7 +49,7 @@ The original baseplate was machined from HDPE on an Othermill tabletop CNC mill.
 #### i. Downloads
 1. **Autodesk Fusion 360** (or equivalent CAD/CAM software).
 2. **OtherPlan** (Othermill CNC control software).
-3. **3D Design Files:** `Baseplate (HB_B10)` and `Spoilholder` *(see [`hardware/cad/README.md`](../../hardware/cad/README.md) and [`docs/implementation_plan/phase-1-v1-recovery.md`](../implementation_plan/phase-1-v1-recovery.md))*.
+3. **3D Design Files:** `Baseplate (HB_B10)` and `Spoilholder` *(see [`hardware/cad/v1_parametric/`](../../hardware/cad/v1_parametric/README.md) for parametric CAD & STLs)*.
 
 #### ii. Steps to Mill
 

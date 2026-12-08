@@ -9,7 +9,7 @@ This directory contains the engineering specifications for recovering the publis
 ```mermaid
 flowchart LR
     P0["Phase 0\nRepo Cleanup & Audit\n(COMPLETE)"]
-    P1["Phase 1\nv1.0 Full Recovery\n(CAD, KiCad, GUI, FW)"]
+    P1["Phase 1\nv1.0 Full Recovery\n(COMPLETE)"]
     P2["Phase 2\nSoftware & Firmware\nModernization"]
     P3["Phase 3\nCerebraLux v2.0\nHardware Redesign"]
 

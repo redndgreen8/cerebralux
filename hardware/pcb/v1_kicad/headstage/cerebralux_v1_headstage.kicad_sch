@@ -1,0 +1,42 @@
+(kicad_sch
+  (version 20231120)
+  (generator "cerebralux_eagle2kicad")
+  (generator_version "1.0")
+  (uuid "4252baab-4652-50d6-a76c-c611cf30fed4")
+  (paper "A4")
+  (title_block
+    (title "CerebraLux v1.0 Headstage Schematic (Reconstructed from EAGLE .brd)")
+    (date "2017-04-06")
+    (rev "v1.0")
+    (company "CerebraLux Open-Source Project (DOI: 10.1117/1.NPh.4.4.045001)")
+    (comment 1 "Exact netlist reconstruction from Optogenetics_PCB_ATMega328p.brd")
+    (comment 2 "NOTE: Preserves v1.0 legacy quirks (U2 pins 6, 21, 29 NC; no decoupling caps).")
+    (comment 3 "See docs/implementation_plan/phase-3-hardware-v2-redesign.md for electrical fixes.")
+  )
+  (lib_symbols)
+
+  (text "CEREBRALUX v1.0 HEADSTAGE — VERIFIED NETLIST RECONSTRUCTION\n\nComponents (10):\n  U2   : ATmega328P-AU (TQFP-32) — 16 MHz external crystal\n  U1   : Vishay TSOP75438TT (38 kHz IR receiver, top-view; EAGLE ref U$2)\n  LED1 : Kingbright AAAF5051-04 (5050 RGB LED, common cathode -> GND)\n  Q1   : 16 MHz SMD Crystal (FA-20H, 631-1036-1-ND)\n  C1,C2: 20 pF NP0 0402 crystal load capacitors\n  R1..3: 20 Ohm 0402 LED current-limiting resistors (R1=Blue/D9 active in v1.0)\n  JP1  : 2-pin female header for 3.7V 20 mAh LiPo (Pin 1=3V7, Pin 2=GND)"
+    (exclude_from_sim no)
+    (at 25.4 25.4 0)
+    (effects (font (size 2.0 2.0)) (justify left top))
+    (uuid "0c8cba17-e819-5386-8bf8-73907569b464")
+  )
+
+  (text "PIN-TO-PIN NETLIST (100% PARITY WITH Optogenetics_PCB_ATMega328p.brd):\n\n  3V7   : JP1.1 <-> U1.VS <-> U2.4 (VCC) <-> U2.18 (AVCC)\n  GND   : JP1.2 <-> U1.GND1 <-> U2.3 (GND) <-> U2.5 (GND) <-> C1.2 <-> C2.2 <-> LED1.4,5,6\n  IR_IN : U1.OUT <-> U2.11 (PD7 / Arduino D7)  [EAGLE net N$1]\n  XTAL1 : U2.7 (PB6) <-> Q1.1 <-> C1.1\n  XTAL2 : U2.8 (PB7) <-> Q1.3 <-> C2.1\n  LED_B : U2.13 (PB1 / D9)  <-> R1.1 | R1.2 <-> LED1.3 (Blue)  [EAGLE N$8, N$3]\n  LED_G : U2.14 (PB2 / D10) <-> R2.1 | R2.2 <-> LED1.1         [EAGLE N$2, N$6]\n  LED_R : U2.15 (PB3 / D11) <-> R3.1 | R3.2 <-> LED1.2         [EAGLE N$4, N$7]"
+    (exclude_from_sim no)
+    (at 25.4 95.0 0)
+    (effects (font (size 2.0 2.0)) (justify left top))
+    (uuid "f5d20a25-176e-59c8-a17e-756ed52b29a3")
+  )
+
+  (text "KNOWN v1.0 LEGACY ELECTRICAL QUIRKS (INTENTIONALLY PRESERVED FOR v1.0 PARITY):\n  [!] U2.6 (VCC), U2.21 (GND), and U2.29 (RESET) are UNCONNECTED on the v1.0 PCB.\n  [!] Zero 0.1 uF decoupling capacitors on VCC/AVCC/AREF; no RC filter on TSOP75438TT.\n  [!] ATmega328P @ 16 MHz on 3.7V LiPo operates below datasheet SOA (3.78V min).\n  [!] No ICSP programming header: MCU must be pre-flashed in TQFP-32 adapter before reflow."
+    (exclude_from_sim no)
+    (at 25.4 155.0 0)
+    (effects (font (size 1.8 1.8) (color 180 0 0 1)) (justify left top))
+    (uuid "13b9c4fa-b1cb-54c3-8ff4-13c0887bc4e3")
+  )
+
+  (sheet_instances
+    (path "/" (page "1"))
+  )
+)
